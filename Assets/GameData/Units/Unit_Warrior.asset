@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ca3d7cd0fd13e381bf3e105a11d8843, type: 3}
+  m_Name: Unit_Warrior
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.Data.UnitData
+  archetype: 0
+  displayName: "\u0412\u043E\u0457\u043D"
+  maxHealth: 580
+  attackDamage: 80
+  attackInterval: 1.1
+  moveSpeed: 1.9
+  detectionRadius: 4.4
+  attackRange: 0.88
+  collisionRadius: 0.4
+  targetDomain: 0
+  isFlying: 0
+  isBuilding: 0
+  isPassiveEgg: 0
+  projectileKind: 0
+  projectileSpeed: 2
+  splashRadius: 0
+  canCharge: 0
+  chargeTriggerSeconds: 1.35
+  chargeSpeedMultiplier: 1.75
+  chargeDamageMultiplier: 2
+  deathSpawnUnit: {fileID: 0}
+  hatchRebornUnit: {fileID: 0}
+  hatchDelaySeconds: 2.6
+  deathExplosionDamage: 0
+  deathExplosionRadius: 1.6
+  blueSprite: {fileID: 21300000, guid: 55bdf03b7fcd1fc3f89f06c46358cf7b, type: 3}
+  redSprite: {fileID: 21300000, guid: fe534ea70284048c6ac77a3815c8120d, type: 3}
+  visualScale: 0.78

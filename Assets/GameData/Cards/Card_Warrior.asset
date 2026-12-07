@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a55a338e9a95a8294ff3443b5c59e5, type: 3}
+  m_Name: Card_Warrior
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.Data.CardData
+  cardId: warrior
+  cardName: "\u0412\u043E\u0457\u043D"
+  description: "\u0423\u043D\u0456\u0432\u0435\u0440\u0441\u0430\u043B\u044C\u043D\u0438\u0439 \u043B\u0438\u0446\u0430\u0440 \u0431\u043B\u0438\u0436\u043D\u044C\u043E\u0433\u043E \u0431\u043E\u044E \u0437\u0456 \u0449\u0438\u0442\u043E\u043C \u0456 \u043C\u0435\u0447\u0435\u043C. \u0410\u0442\u0430\u043A\u0443\u0454 \u043D\u0430\u0437\u0435\u043C\u043D\u0456 \u0446\u0456\u043B\u0456."
+  cardType: 0
+  manaCost: 3
+  icon: {fileID: 21300000, guid: d85e73aefb73730638f9a64b4a49c079, type: 3}
+  accentColor: {r: 0.24, g: 0.58, b: 0.96, a: 1}
+  unitData: {fileID: 11400000, guid: 6b39245cdfe41fce6ae21547c90d1baa, type: 2}
+  spawnCount: 1
+  spawnSpread: 0.5
+  spellKind: 0
+  spellRadius: 0.8
+  spellDamage: 0
+  spellHealPerTick: 0
+  spellDuration: 1
+  spellTicks: 1

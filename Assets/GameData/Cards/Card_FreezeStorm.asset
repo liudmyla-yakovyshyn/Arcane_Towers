@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a55a338e9a95a8294ff3443b5c59e5, type: 3}
+  m_Name: Card_FreezeStorm
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.Data.CardData
+  cardId: freeze_storm
+  cardName: "\u041A\u0440\u0438\u0436\u0430\u043D\u0438\u0439 \u0412\u0438\u0445\u043E\u0440"
+  description: "\u041C\u0415\u0425\u0410\u041D\u0406\u041A\u0410 \u0417\u0410\u041C\u041E\u0420\u041E\u0417\u041A\u0418: \u0441\u043A\u043E\u0432\u0443\u0454 \u043A\u0440\u0438\u0433\u043E\u044E \u0432\u043E\u0440\u043E\u0436\u0456 \u0432\u0456\u0439\u0441\u044C\u043A\u0430 \u0442\u0430 \u0431\u0430\u0448\u0442\u0438 \u043D\u0430 3 \u0441\u0435\u043A\u0443\u043D\u0434\u0438, \u0437\u0443\u043F\u0438\u043D\u044F\u044E\u0447\u0438 \u0457\u0445\u043D\u0456\u0439 \u0440\u0443\u0445 \u0456 \u0441\u0442\u0440\u0456\u043B\u044C\u0431\u0443!"
+  cardType: 2
+  manaCost: 3
+  icon: {fileID: 21300000, guid: e41bb3ebb3791f9eaa0a29aa34961a4e, type: 3}
+  accentColor: {r: 0.32, g: 0.88, b: 1, a: 1}
+  unitData: {fileID: 0}
+  spawnCount: 1
+  spawnSpread: 0.5
+  spellKind: 2
+  spellRadius: 2.35
+  spellDamage: 75
+  spellHealPerTick: 0
+  spellDuration: 3
+  spellTicks: 1

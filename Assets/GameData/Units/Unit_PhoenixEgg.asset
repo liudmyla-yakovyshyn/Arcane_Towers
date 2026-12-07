@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ca3d7cd0fd13e381bf3e105a11d8843, type: 3}
+  m_Name: Unit_PhoenixEgg
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.Data.UnitData
+  archetype: 6
+  displayName: "\u0412\u043E\u0433\u043D\u044F\u043D\u0435 \u042F\u0439\u0446\u0435"
+  maxHealth: 260
+  attackDamage: 0
+  attackInterval: 2
+  moveSpeed: 0
+  detectionRadius: 1
+  attackRange: 0.5
+  collisionRadius: 0.36
+  targetDomain: 0
+  isFlying: 0
+  isBuilding: 0
+  isPassiveEgg: 1
+  projectileKind: 0
+  projectileSpeed: 2
+  splashRadius: 0
+  canCharge: 0
+  chargeTriggerSeconds: 1.35
+  chargeSpeedMultiplier: 1.75
+  chargeDamageMultiplier: 2
+  deathSpawnUnit: {fileID: 0}
+  hatchRebornUnit: {fileID: 11400000, guid: 3bff414df5d15c12fa9d17bf4333a81f, type: 2}
+  hatchDelaySeconds: 2.6
+  deathExplosionDamage: 0
+  deathExplosionRadius: 1.6
+  blueSprite: {fileID: 21300000, guid: 3caa59c2ac2f2a0caba870aefe12b47c, type: 3}
+  redSprite: {fileID: 21300000, guid: 77849064ed6dae1938ecc67481bd6b9d, type: 3}
+  visualScale: 0.72

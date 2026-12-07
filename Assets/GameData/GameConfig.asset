@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cba1af7424deba001a41d8bbef6e5cb4, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.Data.GameConfig
+  environmentMode: 0
+  matchDurationSeconds: 240
+  doubleElixirStartRemaining: 60
+  startingMana: 5
+  maxMana: 10
+  normalManaRegenPerSec: 0.5
+  doubleManaRegenPerSec: 1
+  princessTowerHp: 1500
+  princessTowerDamage: 65
+  princessTowerAttackInterval: 0.85
+  princessTowerRange: 5.4
+  kingTowerHp: 3000
+  kingTowerDamage: 105
+  kingTowerAttackInterval: 1.05
+  kingTowerRange: 5.8
+  arenaGlobalLightColor: {r: 0.95, g: 0.94, b: 1, a: 1}
+  arenaGlobalLightIntensity: 0.96
+  deckCards:
+  - {fileID: 11400000, guid: 73558dea000d045b6b56ebbc312c408b, type: 2}
+  - {fileID: 11400000, guid: d5a982acd2a3aefa89bfa63d9c7ff7dd, type: 2}
+  - {fileID: 11400000, guid: f0bb2429f7f5bb180a19d0ebf430d883, type: 2}
+  - {fileID: 11400000, guid: ad7fa309757953441bdd5633d0d3ae95, type: 2}
+  - {fileID: 11400000, guid: 16d9e938f209050419339e047b3c584f, type: 2}
+  - {fileID: 11400000, guid: 264cd2ce24aaf496ca02f4912c3e185b, type: 2}
+  - {fileID: 11400000, guid: a511dbd6f2ea9219e828e2351661570f, type: 2}
+  - {fileID: 11400000, guid: f9266245fe457b68fb11fec336b22184, type: 2}
+  - {fileID: 11400000, guid: 859c447fa164275dfad5602699db93b9, type: 2}

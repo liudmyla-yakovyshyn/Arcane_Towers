@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ca3d7cd0fd13e381bf3e105a11d8843, type: 3}
+  m_Name: Unit_Golem
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.Data.UnitData
+  archetype: 2
+  displayName: "\u0413\u043E\u043B\u0435\u043C"
+  maxHealth: 1450
+  attackDamage: 120
+  attackInterval: 1.65
+  moveSpeed: 1.15
+  detectionRadius: 7.5
+  attackRange: 1
+  collisionRadius: 0.58
+  targetDomain: 2
+  isFlying: 0
+  isBuilding: 0
+  isPassiveEgg: 0
+  projectileKind: 0
+  projectileSpeed: 2
+  splashRadius: 0
+  canCharge: 0
+  chargeTriggerSeconds: 1.35
+  chargeSpeedMultiplier: 1.75
+  chargeDamageMultiplier: 2
+  deathSpawnUnit: {fileID: 0}
+  hatchRebornUnit: {fileID: 0}
+  hatchDelaySeconds: 2.6
+  deathExplosionDamage: 115
+  deathExplosionRadius: 1.7
+  blueSprite: {fileID: 21300000, guid: 6897dfa4b275ebe5d825e9499eca9a17, type: 3}
+  redSprite: {fileID: 21300000, guid: 31ad930d038c29c7597fefa174edc062, type: 3}
+  visualScale: 0.96
